@@ -10,5 +10,6 @@ public interface UserRepository {
     List<User> getAllUser();
     User getUserByIdNumber(Long idNumber);
     User editUser(User user);
-    void deleteUserById(Long idNumber);
+    void deleteUserByCorreo(String correo);
+    boolean getUserByCorreo(String correo);
 }

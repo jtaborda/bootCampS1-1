@@ -1,4 +1,12 @@
 package co.com.bancolombia.api.dto;
 
-public record EditUserDto(String name, String lastName, Integer idType, Long idNumber) {
+import java.util.Date;
+
+public record EditUserDto(String nombre,
+                          String apellido,
+                          Date fechaNacimiento,
+                          Integer telefono,
+                          String direccion,
+                          String correo,
+                          Long salario) {
 }

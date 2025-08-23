@@ -7,6 +7,7 @@ import lombok.NoArgsConstructor;
 import lombok.Setter;
 
 import java.math.BigInteger;
+import java.util.Date;
 
 @Setter
 @Getter
@@ -18,11 +19,12 @@ public class userEntity {
     @Id
     @GeneratedValue(strategy=GenerationType.IDENTITY)
     private BigInteger id;
-    private String name;
-    private String lastName;
-    private Integer age;
-    private Integer idType;
+    private String nombre;
+    private String apellido;
+    private  Date fechaNacimiento;
+    private Integer telefono;
+    private String direccion;
+    private Long salario;
     @Column(unique = true)
-    private Long idNumber;
-
+    private String correo;
 }

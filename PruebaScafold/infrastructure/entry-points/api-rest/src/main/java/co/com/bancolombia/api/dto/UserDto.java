@@ -1,4 +1,13 @@
 package co.com.bancolombia.api.dto;
 
-public record UserDto(String name, String lastName, Integer idType,Integer age, Long idNumber) {
+import java.util.Date;
+
+public record UserDto(String nombre,
+                      String apellido,
+                      Date fechaNacimiento,
+                      Integer telefono,
+                      String direccion,
+                      String correo,
+                      Long salario
+) {
 }

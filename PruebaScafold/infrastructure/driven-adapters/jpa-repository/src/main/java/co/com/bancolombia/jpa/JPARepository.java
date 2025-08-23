@@ -9,5 +9,6 @@ import java.util.Optional;
 
 public interface JPARepository extends CrudRepository<userEntity, BigInteger>, QueryByExampleExecutor<userEntity> {
 
-    Optional<userEntity>findByIdNumber(Long idNumber);
+    Optional<userEntity>findById(Long idNumber);
+    Optional<userEntity>findByCorreo(String correo);
 }
